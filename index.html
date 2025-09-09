@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pratta Poços Artesianos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="flex justify-between items-center px-8 py-4 bg-white shadow">
+    <div class="flex items-center space-x-2">
+      <img src="logo.png" alt="Logo Pratta" class="h-12">
+      <span class="text-xl font-bold text-blue-700">Pratta Poços Artesianos</span>
+    </div>
+    <nav class="hidden md:flex space-x-6">
+      <a href="#inicio" class="hover:text-blue-600">Início</a>
+      <a href="#sobre" class="hover:text-blue-600">Sobre</a>
+      <a href="#servicos" class="hover:text-blue-600">Serviços</a>
+      <a href="#contato" class="hover:text-blue-600">Contato</a>
+    </nav>
+    <a href="#contato" class="bg-blue-700 text-white px-4 py-2 rounded-lg shadow hover:bg-blue-800">
+      Solicitar Orçamento
+    </a>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="text-center py-20 bg-gradient-to-r from-blue-50 to-blue-100">
+    <img src="logo.png" alt="Logo Pratta" class="mx-auto h-32 mb-6">
+    <h1 class="text-3xl md:text-5xl font-bold text-blue-700">Soluções em Poços Artesianos</h1>
+    <p class="mt-4 text-lg text-gray-600">Qualidade, confiança e tecnologia para atender você.</p>
+    <a href="#contato" class="mt-6 inline-block bg-blue-700 text-white px-6 py-3 rounded-xl shadow hover:bg-blue-800">
+      Fale Conosco
+    </a>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="max-w-5xl mx-auto px-6 py-16">
+    <h2 class="text-2xl font-bold text-center text-blue-700 mb-8">Sobre Nós</h2>
+    <p class="text-center text-gray-600 leading-relaxed">
+      A <strong>Pratta Poços Artesianos</strong> é especializada em perfuração, manutenção e
+      consultoria de poços artesianos, oferecendo soluções seguras e sustentáveis
+      para garantir água de qualidade. Com experiência e dedicação, levamos confiança a cada cliente.
+    </p>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="bg-white py-16">
+    <h2 class="text-2xl font-bold text-center text-blue-700 mb-12">Nossos Serviços</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="p-6 bg-blue-50 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-lg font-bold text-blue-700 mb-2">Perfuração de Poços</h3>
+        <p class="text-gray-600">Tecnologia moderna para garantir eficiência e durabilidade.</p>
+      </div>
+      <div class="p-6 bg-blue-50 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-lg font-bold text-blue-700 mb-2">Manutenção</h3>
+        <p class="text-gray-600">Serviços de manutenção preventiva e corretiva.</p>
+      </div>
+      <div class="p-6 bg-blue-50 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-lg font-bold text-blue-700 mb-2">Consultoria</h3>
+        <p class="text-gray-600">Orientação técnica especializada para seu projeto.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-16 bg-gradient-to-r from-blue-50 to-blue-100">
+    <h2 class="text-2xl font-bold text-center text-blue-700 mb-8">Fale Conosco</h2>
+    <form class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow space-y-4">
+      <input type="text" placeholder="Nome" class="w-full border px-4 py-2 rounded-lg">
+      <input type="email" placeholder="E-mail" class="w-full border px-4 py-2 rounded-lg">
+      <textarea placeholder="Mensagem" class="w-full border px-4 py-2 rounded-lg"></textarea>
+      <button class="bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white text-center py-4">
+    <p>&copy; 2025 Pratta Poços Artesianos - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
